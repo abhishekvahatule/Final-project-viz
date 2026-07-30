@@ -1,4 +1,5 @@
 # FIFA World Cup 2026 Player Performance Dashboard
+https://final-project-viz-h9dvupcdf5rbclvlwhacgo.streamlit.app/
 
 ## Technologies
 - Python
